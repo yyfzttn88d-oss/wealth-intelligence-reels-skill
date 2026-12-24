@@ -6,7 +6,7 @@ Neu für mehr Reichweite (22.12.2026):
 - Wort-für-Wort-Untertitel (aktuelles Wort in Gold) bei hook/text/compare/list – viele schauen ohne Ton.
 - Langsamer Zoom in jeder Szene und kurzer Lichtblitz beim Szenenwechsel (Bewegung hält Zuschauer).
 - Kürzeres Ende, damit das Reel schneller von vorn beginnt (Wiederholungen zählen).
-Aufruf: `python3 tools/reels/reel_template.py script.json render voice.mp3 out.mp4`
+Aufruf: `python3 reel_template.py script.json render voice.mp3 out.mp4`
 
 Regie-Prinzipien (22.12.2026, nach Disneys Animationsregeln):
 - Elemente kommen gestaffelt und mit leichtem Überschwingen (Ausholen/Nachschwingen) statt mit gleichmässigem Tempo.

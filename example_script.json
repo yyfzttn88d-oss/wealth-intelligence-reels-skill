@@ -1,0 +1,70 @@
+{
+  "topic": "Sunk cost fallacy",
+  "area": "psychology",
+  "header": "Psychology of money",
+  "footer": "Fictional example  ·  Psychology & financial education",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "You paid $20 for a movie. It's terrible.",
+      "big": "Stay or leave?",
+      "say": "You paid twenty dollars for a movie ticket. Thirty minutes in, it's terrible. Do you stay, or leave?"
+    },
+    {
+      "type": "text",
+      "kicker": "Most people stay",
+      "title": "The sunk cost fallacy",
+      "body": "We keep going because of what we already spent, not because of what's ahead.",
+      "note": "Described by Arkes & Blumer (1985)",
+      "say": "Most people stay. That's the sunk cost fallacy. We keep going because of what we already spent, not because of what's still ahead."
+    },
+    {
+      "type": "compare",
+      "title": "The $20 is gone either way",
+      "sides": [
+        {
+          "label": "Stay",
+          "value": "$20 + 90 min",
+          "detail": "Money spent, evening lost"
+        },
+        {
+          "label": "Leave",
+          "value": "$20",
+          "detail": "Money spent, evening saved"
+        }
+      ],
+      "say": "But the twenty dollars is gone either way. Staying costs you the money and your evening. Leaving only costs you the money."
+    },
+    {
+      "type": "list",
+      "title": "Where it shows up",
+      "items": [
+        "Finishing a course you dislike because you paid for it",
+        "Holding on to a loss just to \"get even\"",
+        "Repairing an old car again and again"
+      ],
+      "say": "It shows up everywhere. Finishing a course you dislike, holding on to a loss just to get even, or repairing an old car again and again."
+    },
+    {
+      "type": "quiz",
+      "question": "You spent 3 years on a degree you hate. What should matter most for your next step?",
+      "options": [
+        "The 3 years you already spent",
+        "What you want from the next 3 years",
+        "What others will think"
+      ],
+      "answer": "B",
+      "explain": "Past costs can't be recovered. Decide on what's ahead.",
+      "say": "Quick quiz. You spent three years on a degree you hate. What should matter most for your next step?",
+      "reveal_say": "B. Past costs can't be recovered. Decide based on what's ahead."
+    },
+    {
+      "type": "end",
+      "title": "Ask yourself: what would I choose",
+      "sub": "if I were starting fresh?",
+      "question": "Where have you fallen for it? Tell me in the comments",
+      "say": "Next time, ask yourself: what would I choose if I were starting fresh? Where have you fallen for this? Tell me in the comments."
+    }
+  ],
+  "caption": "You paid $20 for a terrible movie. Do you stay or leave? 🎬🧠\n\nMost people stay — that's the sunk cost fallacy (Arkes & Blumer, 1985). The money is gone either way; only the future is still yours to decide.\n\nWhere have you fallen for it? Tell me in the comments 👇\n\nFollow @wealth__intelligence for more psychology and economics.\n\n#Psychology #SunkCost #DecisionMaking #MoneyMindset #WealthIntelligence"
+}

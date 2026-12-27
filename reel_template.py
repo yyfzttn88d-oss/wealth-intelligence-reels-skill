@@ -13,6 +13,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import *
 import music as M
+import visuals as V
 
 SR = 44100
 LEAD, TAIL = 0.25, 0.45
@@ -23,6 +24,11 @@ QUIZ_WAIT = 3.0
 def load(path):
     with open(path) as f:
         s = json.load(f)
+    for sc in s["scenes"]:
+        if sc.get("visual"):
+            V.check(sc["visual"])
+        for n in sc.get("icons", []):
+            V.check({"kind": "icons", "items": [n]})
     segs = []  # (scene_index, part, text)
     for i, sc in enumerate(s["scenes"]):
         segs.append((i, "main", sc["say"].strip()))
@@ -272,9 +278,9 @@ def draw_scene(fr, t, it, idx):
         if sc.get("kicker"):
             items.append((K + "k", sp(K + "k", sc["kicker"].upper(), F_BLACK, 40, TEAL, max_w=900)))
         if sc.get("title"):
-            items.append((K + "t", sp(K + "t", sc["title"], F_BLACK, 92 if ty == "hook" else 78, INK if ty == "hook" else GOLD, max_w=940)))
+            items.append((K + "t", sp(K + "t", sc["title"], F_BLACK, (84 if sc.get("visual") else 92) if ty == "hook" else 78, INK if ty == "hook" else GOLD, max_w=940)))
         if sc.get("big"):
-            pnl_txt = sp(K + "b", sc["big"], F_BLACK, 150, GOLD, max_w=900)
+            pnl_txt = sp(K + "b", sc["big"], F_BLACK, 124 if sc.get("visual") else 150, GOLD, max_w=900)
             if K + "b_glow" not in _S:
                 _S[K + "b_glow"] = glow_sprite(pnl_txt, GOLD, radius=24, strength=0.6)
             items.append((K + "b", pnl_txt))
@@ -283,7 +289,14 @@ def draw_scene(fr, t, it, idx):
         if sc.get("note"):
             items.append((K + "n", sp(K + "n", sc["note"], F_SEMI, 32, MUTED, max_w=860)))
         total_h = sum(s.height for _, s in items) + 34 * (len(items) - 1)
-        stack(fr, t, t0 + 0.05, t1, items, 960 - total_h / 2)
+        if sc.get("visual"):
+            # picture on top, text below; the band ends above the captions (y 1370)
+            vh = max(230, min(430, 1070 - total_h - 50))
+            top = max(290, 840 - (vh + 50 + total_h) / 2)
+            V.draw(fr, t, t0, t1, sc["visual"], top, vh)
+            stack(fr, t, t0 + 0.05, t1, items, top + vh + 50)
+        else:
+            stack(fr, t, t0 + 0.05, t1, items, 960 - total_h / 2)
     elif ty == "compare":
         a, dy = appear(t, t0 + 0.05, t1)
         title = sp(K + "t", sc["title"], F_BLACK, 70, INK, max_w=940)
@@ -333,7 +346,11 @@ def draw_scene(fr, t, it, idx):
             y = oy + j * 155 + 65
             paste(fr, _S[key], 540, y + dd, aa * dim)
             paste(fr, sp(K + f"ol{j}", letter, F_BLACK, 54, GOLD), 150, y + dd, aa * dim)
-            ot = sp(K + f"ot{j}", opt, F_BOLD, 44, INK, max_w=680, align="left")
+            has_ic = j < len(sc.get("icons", []))
+            ot = sp(K + f"ot{j}", opt, F_BOLD, 44, INK, max_w=560 if has_ic else 680, align="left")
+            if has_ic:
+                k = 1 + (0.12 * abs(math.sin((t - it["reveal"]) * 5)) if rev and ok else 0)
+                paste(fr, V.icon(sc["icons"][j], 104), 905, y + dd, aa * dim, scale=k)
             paste(fr, ot, 210, y + dd - ot.height / 2, aa * dim, anchor="tl")
         cy = oy + len(sc["options"]) * 155 + 140
         if it["count0"] <= t < it["reveal"]:
@@ -356,7 +373,13 @@ def draw_scene(fr, t, it, idx):
         if sc.get("promo"):
             items.append((K + "p", sp(K + "p", sc["promo"], F_SEMI, 40, TEAL, max_w=880)))
         total_h = sum(s.height for _, s in items) + 40 * (len(items) - 1)
-        stack(fr, t, t0 + 0.05, None, items, 900 - total_h / 2, gap=40)
+        if sc.get("visual"):
+            vh = max(220, min(340, 1070 - total_h - 50))
+            top = max(290, 840 - (vh + 50 + total_h) / 2)
+            V.draw(fr, t, t0, None, sc["visual"], top, vh)
+            stack(fr, t, t0 + 0.05, None, items, top + vh + 50, gap=40)
+        else:
+            stack(fr, t, t0 + 0.05, None, items, 900 - total_h / 2, gap=40)
 
 
 def make_draw(s, scenes, total, caps=None):
@@ -370,8 +393,8 @@ def make_draw(s, scenes, total, caps=None):
         for idx, it in enumerate(scenes):
             if it["t0"] - 0.01 <= t < it["t1"] + 0.01 or (idx == len(scenes) - 1 and t >= it["t0"]):
                 # the first scene is fully visible from the very first frame (thumbnail + instant hook)
-                tt = t + 1.0 if idx == 0 and t < 0.6 else t
-                draw_scene(layer, tt, it, idx)
+                # (its entrance is moved before the start, so nothing jumps while it plays)
+                draw_scene(layer, t, dict(it, t0=it["t0"] - 1.6) if idx == 0 else it, idx)
                 cur = it
         if cur is not None:
             # slow push-in during each scene keeps the picture moving

@@ -19,3 +19,11 @@ Jetzt beginnt jede Quiz-Auflösung eine eigene Aufnahme: `voice-text` gibt pro A
 (`=== TAKE 1 of 2 ===` …), jeder Block wird einzeln bei ElevenLabs erzeugt (je generations_count 1) und
 `render` bekommt die Dateien kommagetrennt: `render script.json voice1.mp3,voice2.mp3 out.mp4`.
 Eine einzelne Aufnahme wird für Skripte mit Quiz abgelehnt.
+
+
+Bilder in jeder Szene (27.12.2026): Die Reels bestanden nur aus Text. Neu hat jede hook-, text- und end-Szene
+ein optionales Feld `visual` (Symbole, A-gegen-B-Karten, Menschen-Raster, Balken, Preisschild, Kurve), und eine
+quiz-Szene ein Feld `icons` (ein Symbol pro Antwort). Alle Arten stehen oben in `visuals.py`, die Symbolnamen sind
+die Dateinamen in `icons/`. Beispiel: `example_script.json`. Zum Rendern werden `engine.py`, `music.py`,
+`reel_template.py`, `visuals.py` und der Ordner `icons/` gebraucht.
+Symbole: Microsoft Fluent Emoji, MIT-Lizenz (`icons/LICENSE.txt`).

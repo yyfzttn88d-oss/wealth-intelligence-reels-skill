@@ -1,70 +1,7 @@
-{
-  "topic": "Sunk cost fallacy",
-  "area": "psychology",
-  "header": "Psychology of money",
-  "footer": "Fictional example  ·  Psychology & financial education",
-  "scenes": [
-    {
-      "type": "hook",
-      "title": "You paid $20 for a movie. It's terrible.",
-      "big": "Stay or leave?",
-      "say": "You paid twenty dollars for a movie ticket. Thirty minutes in, it's terrible. Do you stay, or leave?"
-    },
-    {
-      "type": "text",
-      "kicker": "Most people stay",
-      "title": "The sunk cost fallacy",
-      "body": "We keep going because of what we already spent, not because of what's ahead.",
-      "note": "Described by Arkes & Blumer (1985)",
-      "say": "Most people stay. That's the sunk cost fallacy. We keep going because of what we already spent, not because of what's still ahead."
-    },
-    {
-      "type": "compare",
-      "title": "The $20 is gone either way",
-      "sides": [
-        {
-          "label": "Stay",
-          "value": "$20 + 90 min",
-          "detail": "Money spent, evening lost"
-        },
-        {
-          "label": "Leave",
-          "value": "$20",
-          "detail": "Money spent, evening saved"
-        }
-      ],
-      "say": "But the twenty dollars is gone either way. Staying costs you the money and your evening. Leaving only costs you the money."
-    },
-    {
-      "type": "list",
-      "title": "Where it shows up",
-      "items": [
-        "Finishing a course you dislike because you paid for it",
-        "Holding on to a loss just to \"get even\"",
-        "Repairing an old car again and again"
-      ],
-      "say": "It shows up everywhere. Finishing a course you dislike, holding on to a loss just to get even, or repairing an old car again and again."
-    },
-    {
-      "type": "quiz",
-      "question": "You spent 3 years on a degree you hate. What should matter most for your next step?",
-      "options": [
-        "The 3 years you already spent",
-        "What you want from the next 3 years",
-        "What others will think"
-      ],
-      "answer": "B",
-      "explain": "Past costs can't be recovered. Decide on what's ahead.",
-      "say": "Quick quiz. You spent three years on a degree you hate. What should matter most for your next step?",
-      "reveal_say": "B. Past costs can't be recovered. Decide based on what's ahead."
-    },
-    {
-      "type": "end",
-      "title": "Ask yourself: what would I choose",
-      "sub": "if I were starting fresh?",
-      "question": "Where have you fallen for it? Tell me in the comments",
-      "say": "Next time, ask yourself: what would I choose if I were starting fresh? Where have you fallen for this? Tell me in the comments."
-    }
-  ],
-  "caption": "You paid $20 for a terrible movie. Do you stay or leave? 🎬🧠\n\nMost people stay — that's the sunk cost fallacy (Arkes & Blumer, 1985). The money is gone either way; only the future is still yours to decide.\n\nWhere have you fallen for it? Tell me in the comments 👇\n\nFollow @wealth__intelligence for more psychology and economics.\n\n#Psychology #SunkCost #DecisionMaking #MoneyMindset #WealthIntelligence"
-}
+{"topic":"Spacing effect","area":"psychology","header":"Memory test","footer":"Free money quiz: link in bio · Education only",
+"scenes":[
+{"type":"hook","title":"3 hours tonight, or 1 hour on 3 days?","big":"A or B?","visual":{"kind":"versus","items":["crescent-moon","calendar"],"labels":["3 h tonight","3 × 1 h"]},"say":"Same three hours. Which plan wins?"},
+{"type":"quiz","question":"Same 3 hours of study. What do you remember best weeks later?","options":["Spread over 3 days","All in one night","No difference"],"icons":["calendar","crescent-moon","balance-scale"],"answer":"A","explain":"Spacing beats cramming","say":"You have a test in a few weeks. One long night, three short days, or no difference?","reveal_say":"A. Spread it out."},
+{"type":"text","title":"The spacing effect","body":"Coming back after a break makes a memory stick.","note":"Ebbinghaus, 1885 · Cepeda et al., 2006","visual":{"kind":"icons","items":["brain","brain","brain"],"labels":["Day 1","Day 2","Day 3"],"move":"pulse"},"say":"It's the spacing effect. Every time you come back, the memory gets stronger."},
+{"type":"end","title":"Cram or","sub":"spread?","question":"What do you do before a test?","promo":"Free 10-question money quiz: link in bio","visual":{"kind":"icons","items":["books"]},"say":"Now try the free quiz in bio."}],
+"caption":"3 hours tonight, or 1 hour on 3 days? 📚🧠\n\nPsychologists call the answer the spacing effect (Ebbinghaus, 1885; Cepeda et al., 2006).\n\nA, B or C? Comment your answer 👇\n\nFollow @wealth__intelligence for daily brain & money challenges\n\nFree 10-question money quiz: link in bio 👉 wealthintelligence.academy\n\n#Psychology #SpacingEffect #StudyTips #Memory #WealthIntelligence"}

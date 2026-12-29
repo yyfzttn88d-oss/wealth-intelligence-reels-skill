@@ -24,11 +24,16 @@ QUIZ_WAIT = 3.0
 def load(path):
     with open(path) as f:
         s = json.load(f)
-    for sc in s["scenes"]:
-        if sc.get("visual"):
-            V.check(sc["visual"])
-        for n in sc.get("icons", []):
-            V.check({"kind": "icons", "items": [n]})
+    for i, sc in enumerate(s["scenes"]):
+        # Tim, 29 Dec 2026: reels without symbols. Only plain charts (bars, line, price) stay.
+        v = sc.get("visual")
+        if v and v.get("kind") in ("icons", "versus", "grid"):
+            print(f"Scene {i + 1}: symbols are switched off (Tim, 29 Dec 2026), picture left out.", file=sys.stderr)
+            del sc["visual"]
+        elif v:
+            v.pop("icon", None)
+            V.check(v)
+        sc.pop("icons", None)
     segs = []  # (scene_index, part, text)
     for i, sc in enumerate(s["scenes"]):
         segs.append((i, "main", sc["say"].strip()))

@@ -1,5 +1,11 @@
 # Reel-Renderer (verbesserte Version des Skills "wealth-intelligence-reels")
 
+**KEINE SYMBOLE MEHR (Tim, 29.12.2026: "Mach die Videos ohne die Zeichen").** This is Tim's newest decision and
+replaces every older instruction to put icons or pictures in each scene. `reel_template.py` leaves out the kinds
+`icons`, `versus` and `grid` and the quiz `icons` on purpose; that is not an error, so do not work around it and do
+not switch to another renderer. Allowed as `visual`: `bars`, `line`, and `price` without an icon, only where real
+numbers are shown. All other scenes are text only: write a strong `title` and `big` line. No emojis in on-screen text.
+
 Gleiche Bedienung wie im Skill (`voice-text`, `stills`, `render`), gleiche Szenen-Typen.
 Neu für mehr Reichweite (22.12.2026):
 - Die erste Szene ist schon im allerersten Bild voll sichtbar (Vorschaubild + sofortiger Einstieg).

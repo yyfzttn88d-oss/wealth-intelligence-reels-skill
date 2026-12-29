@@ -1,7 +1,43 @@
-{"topic":"Spacing effect","area":"psychology","header":"Memory test","footer":"Free money quiz: link in bio · Education only",
-"scenes":[
-{"type":"hook","title":"3 hours tonight, or 1 hour on 3 days?","big":"A or B?","visual":{"kind":"versus","items":["crescent-moon","calendar"],"labels":["3 h tonight","3 × 1 h"]},"say":"Same three hours. Which plan wins?"},
-{"type":"quiz","question":"Same 3 hours of study. What do you remember best weeks later?","options":["Spread over 3 days","All in one night","No difference"],"icons":["calendar","crescent-moon","balance-scale"],"answer":"A","explain":"Spacing beats cramming","say":"You have a test in a few weeks. One long night, three short days, or no difference?","reveal_say":"A. Spread it out."},
-{"type":"text","title":"The spacing effect","body":"Coming back after a break makes a memory stick.","note":"Ebbinghaus, 1885 · Cepeda et al., 2006","visual":{"kind":"icons","items":["brain","brain","brain"],"labels":["Day 1","Day 2","Day 3"],"move":"pulse"},"say":"It's the spacing effect. Every time you come back, the memory gets stronger."},
-{"type":"end","title":"Cram or","sub":"spread?","question":"What do you do before a test?","promo":"Free 10-question money quiz: link in bio","visual":{"kind":"icons","items":["books"]},"say":"Now try the free quiz in bio."}],
-"caption":"3 hours tonight, or 1 hour on 3 days? 📚🧠\n\nPsychologists call the answer the spacing effect (Ebbinghaus, 1885; Cepeda et al., 2006).\n\nA, B or C? Comment your answer 👇\n\nFollow @wealth__intelligence for daily brain & money challenges\n\nFree 10-question money quiz: link in bio 👉 wealthintelligence.academy\n\n#Psychology #SpacingEffect #StudyTips #Memory #WealthIntelligence"}
+{
+ "topic": "Spacing effect",
+ "area": "psychology",
+ "header": "Memory test",
+ "footer": "Free money quiz: link in bio · Education only",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "3 hours tonight, or 1 hour on 3 days?",
+   "big": "A or B?",
+   "say": "Same three hours. Which plan wins?"
+  },
+  {
+   "type": "quiz",
+   "question": "Same 3 hours of study. What do you remember best weeks later?",
+   "options": [
+    "Spread over 3 days",
+    "All in one night",
+    "No difference"
+   ],
+   "answer": "A",
+   "explain": "Spacing beats cramming",
+   "say": "You have a test in a few weeks. One long night, three short days, or no difference?",
+   "reveal_say": "A. Spread it out."
+  },
+  {
+   "type": "text",
+   "title": "The spacing effect",
+   "body": "Coming back after a break makes a memory stick.",
+   "note": "Ebbinghaus, 1885 · Cepeda et al., 2006",
+   "say": "It's the spacing effect. Every time you come back, the memory gets stronger."
+  },
+  {
+   "type": "end",
+   "title": "Cram or",
+   "sub": "spread?",
+   "question": "What do you do before a test?",
+   "promo": "Free 10-question money quiz: link in bio",
+   "say": "Now try the free quiz in bio."
+  }
+ ],
+ "caption": "3 hours tonight, or 1 hour on 3 days? 📚🧠\n\nPsychologists call the answer the spacing effect (Ebbinghaus, 1885; Cepeda et al., 2006).\n\nA, B or C? Comment your answer 👇\n\nFollow @wealth__intelligence for daily brain & money challenges\n\nFree 10-question money quiz: link in bio 👉 wealthintelligence.academy\n\n#Psychology #SpacingEffect #StudyTips #Memory #WealthIntelligence"
+}
